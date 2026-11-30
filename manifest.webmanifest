@@ -1,0 +1,25 @@
+{
+  "name": "Gravstell365 Norge AS",
+  "short_name": "Gravstell365",
+  "description": "Gravstell365 Norge AS steller gravsteder over hele landet: stelleavtaler, beplantning, tilsyn, oppretting og renhold.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#34524a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
